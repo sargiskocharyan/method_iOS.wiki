@@ -32,8 +32,10 @@
 * By clicking one of contacts, the user can see contact's personal information, call or start chat with her(him).
 * On the settings page, the user can log out from account.
 
-## About
+## About app
 
-_The app have 3 supported languages: **armenian**, **russian** and **english**_
+_The app has 3 supported languages: **armenian**, **russian** and **english**_
 
-_The app also have dark and light modes_
+_The app also has dark and light modes_
+
+_The application has an ability to send a push notification_
