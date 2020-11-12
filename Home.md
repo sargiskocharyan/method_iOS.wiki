@@ -39,3 +39,5 @@ _The app has 3 supported languages: **armenian**, **russian** and **english**_
 _The app also has dark and light modes_
 
 _The application has an ability to send a push notification_
+
+_Use CocoaPods 1.10.0 version_
